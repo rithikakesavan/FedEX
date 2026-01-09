@@ -1,0 +1,39 @@
+body {
+  font-family: Arial;
+  background: #f4f6f9;
+  padding: 20px;
+}
+
+.center {
+  text-align: center;
+  margin-top: 100px;
+}
+
+.btn {
+  padding: 10px 20px;
+  background: #1e90ff;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+table {
+  width: 100%;
+  background: white;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background: #1e90ff;
+  color: white;
+}
+
+.High { color: red; font-weight: bold; }
+.Medium { color: orange; font-weight: bold; }
+.Low { color: green; font-weight: bold; }
